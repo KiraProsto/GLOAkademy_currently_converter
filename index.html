@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Конвертер валют</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Конвертер валют</h1>
+      <p id="rate-info" role="status">Загружаем курсы…</p>
+
+      <form id="converter">
+        <label for="currency">Валюта</label>
+        <select id="currency">
+          <option value="USD">Доллар США (USD)</option>
+          <option value="EUR">Евро (EUR)</option>
+        </select>
+
+        <label for="direction">Направление</label>
+        <select id="direction">
+          <option value="to-rub">Из выбранной валюты в рубли</option>
+          <option value="from-rub">Из рублей в выбранную валюту</option>
+        </select>
+
+        <label for="amount">Сумма</label>
+        <input
+          id="amount"
+          type="text"
+          inputmode="decimal"
+          placeholder="Например, 10,50" />
+
+        <button id="convert" type="submit" disabled>Конвертировать</button>
+        <output id="result" aria-live="polite"></output>
+      </form>
+
+      <a href="https://www.exchangerate-api.com">Курсы от ExchangeRate-API</a>
+    </main>
+  </body>
+</html>
